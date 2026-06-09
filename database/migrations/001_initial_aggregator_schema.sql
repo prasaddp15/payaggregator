@@ -1,0 +1,6 @@
+-- OneRoute initial aggregator schema placeholder.
+-- Add GatewayProvider, GatewayCredential, ClientGatewayConfig, GatewayRoutingRule,
+-- PaymentTransaction, PaymentWebhookLog, RefundTransaction, ChargebackTransaction,
+-- PlayerRiskProfile, ClientSettlementRequest, ClientLedger, UsdtInrConversion,
+-- IdempotencyKey, GatewayHealthLog, AdminAuditLog, and ClientCallbackLog here
+-- after auditing the existing MSSQL database.
